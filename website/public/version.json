@@ -1,0 +1,11 @@
+{
+  "version": "0.10.2",
+  "publishedAt": "2026-12-14",
+  "headline": "多账号转存不再串号，日志随 data 卷持久化可查，频道「加载更多」恢复可用。",
+  "highlights": [
+    "115、天翼、123、夸克账号凭据改为请求级作用域，多账号并发转存不再串号；天翼与 123 转存受理即返回，不再轮询等待落盘确认。",
+    "文件日志写入 data 卷 data/logs 并随数据卷自动持久化，请求带 request-id、敏感凭据脱敏后落盘，出问题有迹可查。",
+    "修复 Telegram 频道「加载更多」点击无变化：卡片视图此前只展示分组前 20 条，翻页追加的资源被截断隐藏，现在追加结果全量展示。"
+  ],
+  "releaseNotesUrl": "https://jiangrui1994.github.io/CloudSaver/release-notes/0.10.2"
+}
